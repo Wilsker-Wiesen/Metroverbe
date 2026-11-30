@@ -1,7 +1,7 @@
 /*
   Verbdaten der App. Gebaut aus lernfolge/*.json von werkzeuge/baue_verben.py.
   Nicht von Hand ändern, sonst ist die Änderung beim nächsten Bau weg.
-  Stand: 2026-11-08, 340 Verben.
+  Stand: 2026-12-01, 342 Verben.
 
   Felder: siehe lernfolge/README_lernfolge.md
 */
@@ -243,6 +243,7 @@ window.VERB_DATEN = {
     {"inf": "apparaître", "de": "auftauchen, erscheinen", "typ": "irr", "jahr": 3, "unite": 2, "prio": 2, "pres": ["apparais", "apparais", "apparaît", "apparaissons", "apparaissez", "apparaissent"], "pp": "apparu", "subjonctif": ["apparaisse", "apparaisses", "apparaisse", "apparaissions", "apparaissiez", "apparaissent"], "tipp": "Baut wie connaître, das Participe passé ist apparu."},
     {"inf": "exister", "de": "existieren", "typ": "er", "jahr": 3, "unite": 2, "prio": 3},
     {"inf": "rendre", "de": "zurückgeben; machen (+ Adjektiv)", "typ": "dre", "jahr": 3, "unite": 2, "prio": 2},
+    {"inf": "comparer", "de": "vergleichen", "typ": "er", "jahr": 3, "unite": 2, "prio": 2},
     {"inf": "ressentir", "de": "empfinden, spüren", "typ": "irk", "jahr": 3, "unite": 2, "prio": 2},
     {"inf": "sembler", "de": "scheinen", "typ": "er", "jahr": 3, "unite": 2, "prio": 2},
     {"inf": "chatter", "de": "chatten", "typ": "er", "jahr": 3, "unite": 2, "prio": 3},
@@ -396,6 +397,7 @@ window.VERB_DATEN = {
     {"inf": "parcourir", "de": "durchlaufen, überfliegen (einen Text)", "typ": "irr", "jahr": 4, "unite": 4, "optional": true, "prio": 2, "futurStamm": "parcourr", "pres": ["parcours", "parcours", "parcourt", "parcourons", "parcourez", "parcourent"], "pp": "parcouru", "subjonctif": ["parcoure", "parcoures", "parcoure", "parcourions", "parcouriez", "parcourent"], "tipp": "Baut wie courir, Futurstamm mit zwei r."},
     {"inf": "se frotter", "de": "sich reiben", "typ": "er", "reflexiv": true, "jahr": 4, "unite": 4, "optional": true, "prio": 3},
     {"inf": "tenir", "de": "halten", "typ": "irr", "jahr": 4, "unite": 4, "optional": true, "prio": 1, "futurStamm": "tiendr", "pres": ["tiens", "tiens", "tient", "tenons", "tenez", "tiennent"], "pp": "tenu", "subjonctif": ["tienne", "tiennes", "tienne", "tenions", "teniez", "tiennent"], "tipp": "Formen wie venir, aber Passé composé mit avoir."},
+    {"inf": "tendre", "de": "reichen, ausstrecken", "typ": "dre", "jahr": 4, "unite": 4, "optional": true, "prio": 3, "quelle": "im Verzeichnis nur in der Wendung tendre la main à qn, Partizip tendu dort belegt"},
     {"inf": "intriguer", "de": "neugierig machen", "typ": "er", "jahr": 4, "unite": 4, "optional": true, "prio": 3},
     {"inf": "prêter", "de": "leihen", "typ": "er", "jahr": 4, "unite": 4, "optional": true, "prio": 2},
     {"inf": "croiser", "de": "begegnen (zufällig)", "typ": "er", "jahr": 4, "unite": 4, "optional": true, "prio": 3},
