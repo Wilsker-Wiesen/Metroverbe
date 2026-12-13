@@ -622,7 +622,7 @@
         ${a.bestaetige
           ? `<p>Dein Fortschritt und deine Rekorde werden gelöscht. Das lässt sich nicht rückgängig machen.</p><div class="knoepfe"><button class="knopf warn" data-a="loeschen">Ja, löschen</button><button class="knopf zwei" data-a="abbruch">Behalten</button></div>`
           : `<button class="knopf zwei" data-a="frage-loeschen">Fortschritt zurücksetzen</button>`}
-        <p class="hinweis">Dein Fortschritt wird nur auf diesem Gerät gespeichert.</p>
+        <p class="hinweis">Dein Fortschritt wird nur auf diesem Gerät gespeichert. Die App zählt nur anonym, wie oft sie geöffnet wird – ohne Cookies, ohne IP-Adresse, ohne Gerätekennung.</p>
       </section>`;
   }
   function seiteSetup() {
